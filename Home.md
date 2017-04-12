@@ -1,6 +1,6 @@
-Welcome to the JKJ wiki!
+### Welcome to the JKJ wiki!
 
-这里主要是分享项目中问题，解决方案
+> 这里主要是分享项目中问题，解决方案
 
 * DUNS申请
 * 开发者账号申请
@@ -12,5 +12,5 @@ Welcome to the JKJ wiki!
 * 图片缓存  -- SDWebImage
 * 消息通知  -- 友盟推送
 * 第三方登录 分享  --- U share
-
+* 匠人端图表的展示 -- Charts
 
