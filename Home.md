@@ -19,3 +19,4 @@
 * 仪表盘UI 
 * 无限轮播 -- SDCycleScrollView
 * segment -- DZNSegmentedControl
+* 全屏侧滑返回 -- FDFullscreenPopGesture
