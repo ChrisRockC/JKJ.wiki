@@ -17,3 +17,5 @@
 * 视频图片上传剪辑播放  断点续传 群组（图片全部完成上传再提交）
 * 键盘处理 --  IQKeyboardManager
 * 仪表盘UI 
+* 无限轮播 -- SDCycleScrollView
+* segment -- DZNSegmentedControl
