@@ -20,3 +20,4 @@
 * 无限轮播 -- SDCycleScrollView
 * segment -- DZNSegmentedControl
 * 全屏侧滑返回 -- FDFullscreenPopGesture
+* IOS/Android javascript bridge -- DSBridge
