@@ -21,3 +21,4 @@
 * segment -- DZNSegmentedControl
 * 全屏侧滑返回 -- FDFullscreenPopGesture
 * IOS/Android javascript bridge -- DSBridge
+* 上拉/下拉刷新 -- MJRefresh
