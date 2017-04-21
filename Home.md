@@ -22,3 +22,5 @@
 * 全屏侧滑返回 -- FDFullscreenPopGesture
 * IOS/Android javascript bridge -- DSBridge
 * 上拉/下拉刷新 -- MJRefresh
+* UI效果：毛玻璃 
+* 自定义下滑弹出Popview
