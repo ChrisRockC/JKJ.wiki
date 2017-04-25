@@ -13,7 +13,6 @@
 * 消息通知  -- 友盟推送
 * 第三方登录 分享  --- U share
 * 匠人端图表的展示 -- Charts（Swift） PNCharts
-* 匠人端图文混排 -- YYText
 * 视频图片上传剪辑播放  断点续传 群组（图片全部完成上传再提交）
 * 键盘处理 --  IQKeyboardManager
 * 仪表盘UI 
