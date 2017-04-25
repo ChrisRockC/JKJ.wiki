@@ -29,3 +29,4 @@
 * Cell SectionHeader Footer 行高自适应 
 * 类似微信朋友圈 微博页面布局 九宫格布局 点赞评论分享 -- 
 * HTTPS + Token -- 证书 + Token 都是放在后台 我们去获取即可
+* 匠作描述图文混排 -- YYText （ps: 布局是一方面  还有就是后台的如何去解析数据 安卓的emoji是做不了的）
