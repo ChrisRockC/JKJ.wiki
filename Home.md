@@ -9,7 +9,7 @@
 * 地图     --  高德
 * 实时更新 --  socket
 * 第三方支付集成 --  微信 支付宝
-* 图片缓存  -- SDWebImage
+* 图片缓存 清除缓存  -- SDWebImage
 * 消息通知  -- 友盟推送
 * 第三方登录 分享  --- U share
 * 匠人端图表的展示 -- Charts（Swift） PNCharts
