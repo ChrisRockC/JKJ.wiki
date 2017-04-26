@@ -29,4 +29,4 @@
 * 类似微信朋友圈 微博页面布局 九宫格布局 点赞评论分享 别人评论你、点赞的推送 表情的发送和展示 -- 
 * HTTPS + Token -- 证书 + Token 都是放在后台 我们去获取即可
 * 匠作描述图文混排 -- YYText （ps: 布局是一方面  还有就是后台的如何去解析数据 安卓的emoji是做不了的）
-* 照片选择 -- TZImagePickerController
+* 支持多选、选原图和视频的图片选择器，同时有预览功能 -- TZImagePickerController
