@@ -32,3 +32,4 @@
 * 支持多选、选原图和视频的图片选择器，同时有预览功能 -- TZImagePickerController
 * ActionSheet -- LCActionSheet
 * 复杂页面模块化开发
+* CPU FPS 系统版本号监测 -- GDPerformanceView 
