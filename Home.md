@@ -33,3 +33,4 @@
 * ActionSheet -- LCActionSheet
 * 复杂页面模块化开发
 * CPU FPS 系统版本号监测 -- GDPerformanceView 
+* 检测IDFA 
