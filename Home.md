@@ -2,7 +2,7 @@
 
 > 这里主要是分享项目中问题，解决方案
 
-* CPU FPS监控  --  GDPerformanceView
+* CPU FPS监控  --  GDPerformanceView YYFPSLabel
 * 用户 匠人  --  权限切换
 * DUNS申请
 * 开发者账号申请
@@ -37,3 +37,4 @@
 * CPU FPS 系统版本号监测 -- GDPerformanceView 
 * 检测IDFA 
 * 无网络无数据处理 DZNEmptyDataSet
+* Pusher  推送校验
