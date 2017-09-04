@@ -23,7 +23,7 @@
 * 全屏侧滑返回 -- FDFullscreenPopGesture
 * IOS/Android javascript bridge -- DSBridge
 * 上拉/下拉刷新 -- MJRefresh
-* UI效果：毛玻璃 
+* UI效果：毛玻璃 投影效果
 * 自定义下滑弹出Popview
 * 加密算法 -- 
 * 评价⭐️ 物流进度条 仪表盘 指数解读图表 -- 
