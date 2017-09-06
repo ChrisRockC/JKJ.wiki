@@ -38,3 +38,7 @@
 * 检测IDFA 
 * 无网络无数据处理 DZNEmptyDataSet
 * Pusher  推送校验
+* App瘦身： 资源文件 提出过时的架构 删除无用的第三方 组件化Pod管理
+* Git + Sourcetree
+* fastlane +  蒲公英
+* APM 性能监测
