@@ -41,4 +41,5 @@
 * App瘦身： 资源文件 提出过时的架构 删除无用的第三方 组件化Pod管理
 * Git + Sourcetree
 * fastlane +  蒲公英
+* Apizza接口文档管理  Redmine项目管理
 * APM 性能监测
